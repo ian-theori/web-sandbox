@@ -5,6 +5,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-17
+
+### Added
+
+- Consent banner snippet at the top of `<head>`, before the GA4 tag: a pre-consent tracker blocker and the banner loader.
+- "Cookie settings" button in the footer that reopens the visitor's consent preferences.
+
 ## [0.1.0] - 2026-12-17
 
 ### Added
@@ -14,5 +21,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - On-page list of current cookies, refreshed every 2 seconds.
 - GitHub Actions workflow that deploys `site/` to GitHub Pages when a release is published.
 
-[Unreleased]: https://github.com/ian-theori/web-sandbox/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/ian-theori/web-sandbox/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/ian-theori/web-sandbox/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ian-theori/web-sandbox/releases/tag/v0.1.0
