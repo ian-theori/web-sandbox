@@ -2,13 +2,14 @@
 
 A static page for testing a cookie consent banner. It has no real content and will be deleted after the test.
 
-Site: https://ian-theori.github.io/web-sandbox/
+Site: https://ian-theori.github.io/web-sandbox/ (second banner: https://ian-theori.github.io/web-sandbox/b/)
 
 ## Layout
 
 | Path | Contents |
 | --- | --- |
 | `site/` | The files served on GitHub Pages. Nothing outside this folder is deployed. |
+| `site/b/` | Second test page with a different consent banner, for comparison. |
 | `.github/workflows/deploy.yml` | Deploys `site/` when a release is published. |
 | `CHANGELOG.md` | Changes per version. Release notes are taken from here. |
 

@@ -5,6 +5,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-21
+
+### Added
+
+- Second test page at `site/b/index.html` with a different consent banner, served at `/web-sandbox/b/`. It loads the same fake GA4 tag, so the two banners can be compared under the same conditions.
+- The second page binds its buttons in script instead of inline `onclick` handlers.
+
+### Changed
+
+- README lists the second page; `.gitignore` excludes local tool folders (`.claude/`).
+
 ## [0.2.0] - 2026-12-17
 
 ### Added
@@ -21,6 +32,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - On-page list of current cookies, refreshed every 2 seconds.
 - GitHub Actions workflow that deploys `site/` to GitHub Pages when a release is published.
 
-[Unreleased]: https://github.com/ian-theori/web-sandbox/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/ian-theori/web-sandbox/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/ian-theori/web-sandbox/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/ian-theori/web-sandbox/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ian-theori/web-sandbox/releases/tag/v0.1.0
