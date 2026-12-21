@@ -5,6 +5,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-21
+
+### Changed
+
+- Second test page: set Google consent mode defaults to denied before any Google tag, and mark the fake GA4 tag as statistics so it does not run until the visitor allows statistics. This follows the banner vendor's setup guide, so the two banners are compared with both set up as intended.
+
 ## [0.3.0] - 2026-12-21
 
 ### Added
@@ -32,7 +38,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - On-page list of current cookies, refreshed every 2 seconds.
 - GitHub Actions workflow that deploys `site/` to GitHub Pages when a release is published.
 
-[Unreleased]: https://github.com/ian-theori/web-sandbox/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/ian-theori/web-sandbox/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/ian-theori/web-sandbox/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/ian-theori/web-sandbox/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/ian-theori/web-sandbox/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ian-theori/web-sandbox/releases/tag/v0.1.0

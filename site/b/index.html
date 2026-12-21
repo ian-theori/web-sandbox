@@ -5,13 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Cookie consent test page B</title>
-<!-- Consent banner B. Must stay the first script in <head>. -->
-<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="f4d1488a-2bf3-4b4a-a470-a02089fdcb1c" data-blockingmode="auto" type="text/javascript"></script>
-<!-- Fake GA4 tag for consent testing. The measurement ID does not exist. -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-0000000000"></script>
-<script>
+<!-- Google consent mode defaults: everything denied until the visitor chooses. Must run before any Google tag. -->
+<script data-cookieconsent="ignore">
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_personalization: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    analytics_storage: 'denied',
+    functionality_storage: 'denied',
+    personalization_storage: 'denied',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  gtag('set', 'ads_data_redaction', true);
+  gtag('set', 'url_passthrough', false);
+</script>
+<!-- Consent banner B. Must be the first script after the consent defaults. -->
+<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="f4d1488a-2bf3-4b4a-a470-a02089fdcb1c" data-blockingmode="auto" type="text/javascript"></script>
+<!-- Fake GA4 tag for consent testing. The measurement ID does not exist.
+     Marked as statistics: it stays inert (type text/plain) until the visitor allows statistics. -->
+<script type="text/plain" data-cookieconsent="statistics" async src="https://www.googletagmanager.com/gtag/js?id=G-0000000000"></script>
+<script type="text/plain" data-cookieconsent="statistics">
   gtag('js', new Date());
   gtag('config', 'G-0000000000');
 </script>
